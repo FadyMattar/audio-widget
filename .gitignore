@@ -1,0 +1,11 @@
+# build output and caches
+*.exe
+*.dll
+# per-PC settings and logs
+widget.cfg
+widget.log
+last-device.txt
+# your own icon for local builds
+icon-local.ico
+# test output (may contain your Bluetooth addresses)
+*.txt
