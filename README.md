@@ -1,7 +1,7 @@
 # Audio Widget
 
 It's an audio widget for Windows, faster to open and use than the built-in Bluetooth settings. It connects headphones and speakers in about 3 seconds and keeps the output you choose as the default.
-
+(you must have been connected to the device before, there is no scan for new device feature)
 ## Features
 
 - **Instant connect / disconnect** for paired Bluetooth audio devices. It sends the driver's own reconnect command, the same one the "Connect" button in Sound settings sends. It doesn't remove and re-add Bluetooth services, so Windows doesn't reinstall drivers each time.
